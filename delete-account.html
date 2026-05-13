@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HabitPulse — Account Deletion Request</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0e0e0e;
+      color: #e5e5e5;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 16px;
+      max-width: 540px;
+      width: 100%;
+      padding: 40px 36px;
+    }
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #f5c518;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+    p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #a0a0a0;
+      margin-bottom: 20px;
+    }
+    .steps {
+      background: #121212;
+      border: 1px solid #2a2a2a;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 24px;
+    }
+    .steps h2 {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: #606060;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .step {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 12px;
+      align-items: flex-start;
+    }
+    .step:last-child { margin-bottom: 0; }
+    .step-num {
+      background: #f5c518;
+      color: #0e0e0e;
+      font-size: 12px;
+      font-weight: 700;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .step-text {
+      font-size: 14px;
+      color: #c0c0c0;
+      line-height: 1.5;
+    }
+    .step-text strong { color: #e5e5e5; }
+    .email-block {
+      background: #121212;
+      border: 1px solid #2a2a2a;
+      border-radius: 10px;
+      padding: 18px 24px;
+      margin-bottom: 24px;
+    }
+    .email-block h2 {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: #606060;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .email-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    .email-row:last-child { margin-bottom: 0; }
+    .email-label { color: #606060; }
+    .email-value { color: #e5e5e5; font-weight: 500; }
+    .note {
+      font-size: 13px;
+      color: #606060;
+      line-height: 1.5;
+      border-top: 1px solid #2a2a2a;
+      padding-top: 20px;
+    }
+    a { color: #f5c518; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">HABITPULSE</div>
+    <h1>Account Deletion Request</h1>
+    <p>You can request deletion of your HabitPulse account and all associated personal data at any time. We will process your request within <strong>30 days</strong>.</p>
+
+    <div class="steps">
+      <h2>How to request deletion</h2>
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-text">Send an email to <strong>support@habitpulse.com</strong></div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-text">Use the subject line: <strong>Account Deletion Request</strong></div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-text">Include your <strong>registered email address</strong> in the message body</div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-text">We will confirm deletion via email once completed</div>
+      </div>
+    </div>
+
+    <div class="email-block">
+      <h2>Contact</h2>
+      <div class="email-row">
+        <span class="email-label">Email</span>
+        <span class="email-value"><a href="mailto:support@habitpulse.com">support@habitpulse.com</a></span>
+      </div>
+      <div class="email-row">
+        <span class="email-label">Subject</span>
+        <span class="email-value">Account Deletion Request</span>
+      </div>
+      <div class="email-row">
+        <span class="email-label">Response time</span>
+        <span class="email-value">Within 30 days</span>
+      </div>
+    </div>
+
+    <p class="note">
+      Data deleted includes: your profile, all habit sprints, activity history, payment records, push notification tokens, and any other personally identifiable information associated with your account.
+    </p>
+  </div>
+</body>
+</html>
